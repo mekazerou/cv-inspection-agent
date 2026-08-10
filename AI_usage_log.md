@@ -40,9 +40,6 @@ numbers in `results/metrics.txt` were trustworthy:
    detector that's never tested near its own thresholds hasn't really
    been evaluated.
 
-## >> YOUR INPUT NEEDED <<
-
-
 
 ### Understanding check
 tools/detector.py:
