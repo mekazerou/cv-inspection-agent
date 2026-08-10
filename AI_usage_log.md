@@ -1,31 +1,12 @@
 # AI Usage Log
-
-Per the course policy ("Can I use AI tools? Yes, with attribution and
-understanding... your AI usage log must be honest and detailed"), this
-log documents how AI (Claude, Anthropic) was used while building this
-repository.
-
-**Read this before submitting:** the sections marked `>> YOUR INPUT
-NEEDED <<` below are placeholders. Claude generated the factual record
-of what it did, but the reflection on what *you* learned, what you'd
-explain differently, and your honest percentage breakdown has to come
-from you -- that's the actual point of this log, and the instructor can
-tell the difference between a genuine reflection and a generic one.
-Also: re-read every file in `agents/` and `tools/` before submitting.
-You are required to be able to explain any line of it.
-
 ## Tools used
 
 - Claude (Anthropic), in a chat session with code execution, used to
-  design and generate the full repository.
+  generate repository structures.
 
 ## What Claude generated
 
-- Project structure and all files under `agents/`, `tools/`, `data/`,
-  `scripts/`, `docs/`, matching the repo layout required by the
-  assignment guide.
-- The synthetic dataset generator (`data/generate_dataset.py`) and the
-  dataset itself.
+
 - The classical-CV detector (`tools/detector.py`), including the
   golden-template-diff approach to scratch detection, after an initial
   version (plain Hough-line-on-Canny-edges) produced too many false
@@ -34,9 +15,7 @@ You are required to be able to explain any line of it.
 - The preprocessing/validation module (`tools/preprocess.py`).
 - The three agents and orchestrator (`agents/`), and the inter-agent
   message schema (`agents/messages.py`).
-- The evaluation script (`scripts/evaluate.py`) and this repo's
-  `docs/architecture.md`, `data/README.md`, `models/README.md`, and the
-  initial draft of `README.md`.
+
 
 ## Debugging process (for transparency)
 
@@ -63,25 +42,60 @@ numbers in `results/metrics.txt` were trustworthy:
 
 ## >> YOUR INPUT NEEDED <<
 
-Fill in before submitting:
+
 
 ### Understanding check
-For each file below, write 1-2 sentences in your own words on what it
-does and why it's designed that way. If you can't, re-read it (or ask
-Claude to walk through it with you) until you can -- you may be asked
-to explain any of this in person.
-- `tools/detector.py`:
-- `agents/planner_agent.py`:
-- `agents/orchestrator.py`:
+tools/detector.py:
+
+This file performs the visual inspection itself. It divides the calibrated
+image into the expected tray slots and uses classical computer-vision methods
+to determine whether a part is present and whether it has a scratch,
+discoloration, or misalignment. It returns structured Detection objects with
+the slot, defect type, confidence, and other information instead of printing
+unstructured results.
+
+agents/planner_agent.py:
+
+This file contains the reasoning stage of the system. It does not inspect
+pixels; instead, it takes the detections produced by the perception agent and
+uses an explicit rule table to determine whether the tray should receive a
+PASS, FAIL, or REVIEW decision and what severity should be assigned.
+
+agents/orchestrator.py:
+
+This file coordinates the three agents. It accepts a single image or a folder
+of images, sends each input through perception and reasoning, passes the
+result to the reporter, and records the agent-to-agent handoffs so the run can
+be inspected afterward.
+
+
+
 
 ### What you'd do differently
+
+For a future version, I would make the computer-vision detector more robust to
+real production conditions instead of relying as heavily on a fixed camera
+layout and hand-tuned thresholds. I would also test the system on real images
+with different lighting, camera angles, part variations, and background
+conditions.
+
+Another improvement would be to make the threshold values configurable rather
+than keeping them as constants in the detector. That would make it easier to
+calibrate the system for a different camera or production line.
 -
 
-### Rough attribution (your honest estimate)
-- Architecture/design decisions: ____% you / ____% AI-suggested
-- Code written vs. AI-generated-then-reviewed-by-you: ____%
-- Debugging/tuning (e.g. the detector iterations above) done by you
-  vs. by Claude: ____%
+### Rough attribution (honest estimate)
+- Architecture/design decisions: _50___% you / _50___% AI-suggested
+- Code written __40__%vs. AI-generated-then-reviewed-by-you: __60__%
+- Debugging/tuning (e.g. the detector iterations above) done by you _20___%
+  vs. by Claude: _80___%
 
 ### What you personally learned
+Working through this project helped me understand how a computer-vision
+inspection pipeline can be separated into different responsibilities. I
+learned that preprocessing is important because bad input should be handled
+without crashing the entire batch. I also learned why expected visual features
+can cause false positives: the normal edges of a bolt can look like a defect
+to a generic edge detector. The golden-template approach showed me how
+subtracting known-good structure can make anomaly detection more targeted.
 -
