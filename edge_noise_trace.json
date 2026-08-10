@@ -1,0 +1,630 @@
+{
+  "input_file": "edge_noise.png",
+  "pipeline": [
+    {
+      "stage": "perception",
+      "agent": "PerceptionAgent",
+      "message": {
+        "sender": "PerceptionAgent",
+        "image_file": "edge_noise.png",
+        "preprocessing_warnings": [],
+        "detections": [
+          {
+            "slot": "r0c0",
+            "center": [
+              120,
+              120
+            ],
+            "present": true,
+            "defect_type": "scratch",
+            "confidence": 0.355,
+            "bbox": [
+              60,
+              60,
+              120,
+              120
+            ]
+          },
+          {
+            "slot": "r0c1",
+            "center": [
+              280,
+              120
+            ],
+            "present": true,
+            "defect_type": "discoloration",
+            "confidence": 0.891,
+            "bbox": [
+              220,
+              60,
+              120,
+              120
+            ]
+          },
+          {
+            "slot": "r0c2",
+            "center": [
+              440,
+              120
+            ],
+            "present": true,
+            "defect_type": "discoloration",
+            "confidence": 0.89,
+            "bbox": [
+              380,
+              60,
+              120,
+              120
+            ]
+          },
+          {
+            "slot": "r0c3",
+            "center": [
+              600,
+              120
+            ],
+            "present": true,
+            "defect_type": "discoloration",
+            "confidence": 0.861,
+            "bbox": [
+              540,
+              60,
+              120,
+              120
+            ]
+          },
+          {
+            "slot": "r1c0",
+            "center": [
+              120,
+              280
+            ],
+            "present": true,
+            "defect_type": "discoloration",
+            "confidence": 0.896,
+            "bbox": [
+              60,
+              220,
+              120,
+              120
+            ]
+          },
+          {
+            "slot": "r1c1",
+            "center": [
+              280,
+              280
+            ],
+            "present": true,
+            "defect_type": "discoloration",
+            "confidence": 0.868,
+            "bbox": [
+              220,
+              220,
+              120,
+              120
+            ]
+          },
+          {
+            "slot": "r1c2",
+            "center": [
+              440,
+              280
+            ],
+            "present": true,
+            "defect_type": "discoloration",
+            "confidence": 0.878,
+            "bbox": [
+              380,
+              220,
+              120,
+              120
+            ]
+          },
+          {
+            "slot": "r1c3",
+            "center": [
+              600,
+              280
+            ],
+            "present": true,
+            "defect_type": "discoloration",
+            "confidence": 0.888,
+            "bbox": [
+              540,
+              220,
+              120,
+              120
+            ]
+          },
+          {
+            "slot": "r2c0",
+            "center": [
+              120,
+              440
+            ],
+            "present": true,
+            "defect_type": "discoloration",
+            "confidence": 0.878,
+            "bbox": [
+              60,
+              380,
+              120,
+              120
+            ]
+          },
+          {
+            "slot": "r2c1",
+            "center": [
+              280,
+              440
+            ],
+            "present": true,
+            "defect_type": "discoloration",
+            "confidence": 0.876,
+            "bbox": [
+              220,
+              380,
+              120,
+              120
+            ]
+          },
+          {
+            "slot": "r2c2",
+            "center": [
+              440,
+              440
+            ],
+            "present": true,
+            "defect_type": "scratch",
+            "confidence": 0.369,
+            "bbox": [
+              380,
+              380,
+              120,
+              120
+            ]
+          },
+          {
+            "slot": "r2c3",
+            "center": [
+              600,
+              440
+            ],
+            "present": true,
+            "defect_type": "discoloration",
+            "confidence": 0.87,
+            "bbox": [
+              540,
+              380,
+              120,
+              120
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "stage": "reasoning",
+      "agent": "AnalystAgent",
+      "message": {
+        "sender": "AnalystAgent",
+        "image_file": "edge_noise.png",
+        "decision": "FAIL",
+        "severity": "high",
+        "failing_slots": [
+          {
+            "slot": "r0c0",
+            "center": [
+              120,
+              120
+            ],
+            "present": true,
+            "defect_type": "scratch",
+            "confidence": 0.355,
+            "bbox": [
+              60,
+              60,
+              120,
+              120
+            ]
+          },
+          {
+            "slot": "r0c1",
+            "center": [
+              280,
+              120
+            ],
+            "present": true,
+            "defect_type": "discoloration",
+            "confidence": 0.891,
+            "bbox": [
+              220,
+              60,
+              120,
+              120
+            ]
+          },
+          {
+            "slot": "r0c2",
+            "center": [
+              440,
+              120
+            ],
+            "present": true,
+            "defect_type": "discoloration",
+            "confidence": 0.89,
+            "bbox": [
+              380,
+              60,
+              120,
+              120
+            ]
+          },
+          {
+            "slot": "r0c3",
+            "center": [
+              600,
+              120
+            ],
+            "present": true,
+            "defect_type": "discoloration",
+            "confidence": 0.861,
+            "bbox": [
+              540,
+              60,
+              120,
+              120
+            ]
+          },
+          {
+            "slot": "r1c0",
+            "center": [
+              120,
+              280
+            ],
+            "present": true,
+            "defect_type": "discoloration",
+            "confidence": 0.896,
+            "bbox": [
+              60,
+              220,
+              120,
+              120
+            ]
+          },
+          {
+            "slot": "r1c1",
+            "center": [
+              280,
+              280
+            ],
+            "present": true,
+            "defect_type": "discoloration",
+            "confidence": 0.868,
+            "bbox": [
+              220,
+              220,
+              120,
+              120
+            ]
+          },
+          {
+            "slot": "r1c2",
+            "center": [
+              440,
+              280
+            ],
+            "present": true,
+            "defect_type": "discoloration",
+            "confidence": 0.878,
+            "bbox": [
+              380,
+              220,
+              120,
+              120
+            ]
+          },
+          {
+            "slot": "r1c3",
+            "center": [
+              600,
+              280
+            ],
+            "present": true,
+            "defect_type": "discoloration",
+            "confidence": 0.888,
+            "bbox": [
+              540,
+              220,
+              120,
+              120
+            ]
+          },
+          {
+            "slot": "r2c0",
+            "center": [
+              120,
+              440
+            ],
+            "present": true,
+            "defect_type": "discoloration",
+            "confidence": 0.878,
+            "bbox": [
+              60,
+              380,
+              120,
+              120
+            ]
+          },
+          {
+            "slot": "r2c1",
+            "center": [
+              280,
+              440
+            ],
+            "present": true,
+            "defect_type": "discoloration",
+            "confidence": 0.876,
+            "bbox": [
+              220,
+              380,
+              120,
+              120
+            ]
+          },
+          {
+            "slot": "r2c2",
+            "center": [
+              440,
+              440
+            ],
+            "present": true,
+            "defect_type": "scratch",
+            "confidence": 0.369,
+            "bbox": [
+              380,
+              380,
+              120,
+              120
+            ]
+          },
+          {
+            "slot": "r2c3",
+            "center": [
+              600,
+              440
+            ],
+            "present": true,
+            "defect_type": "discoloration",
+            "confidence": 0.87,
+            "bbox": [
+              540,
+              380,
+              120,
+              120
+            ]
+          }
+        ],
+        "reasoning": [
+          "Slot r0c0: scratch detected (conf=0.355) -- quality reject.",
+          "Slot r0c1: color deviates from reference (conf=0.891) -- route to human review.",
+          "Slot r0c2: color deviates from reference (conf=0.89) -- route to human review.",
+          "Slot r0c3: color deviates from reference (conf=0.861) -- route to human review.",
+          "Slot r1c0: color deviates from reference (conf=0.896) -- route to human review.",
+          "Slot r1c1: color deviates from reference (conf=0.868) -- route to human review.",
+          "Slot r1c2: color deviates from reference (conf=0.878) -- route to human review.",
+          "Slot r1c3: color deviates from reference (conf=0.888) -- route to human review.",
+          "Slot r2c0: color deviates from reference (conf=0.878) -- route to human review.",
+          "Slot r2c1: color deviates from reference (conf=0.876) -- route to human review.",
+          "Slot r2c2: scratch detected (conf=0.369) -- quality reject.",
+          "Slot r2c3: color deviates from reference (conf=0.87) -- route to human review."
+        ],
+        "perception_ref": {
+          "detections": [
+            {
+              "slot": "r0c0",
+              "center": [
+                120,
+                120
+              ],
+              "present": true,
+              "defect_type": "scratch",
+              "confidence": 0.355,
+              "bbox": [
+                60,
+                60,
+                120,
+                120
+              ]
+            },
+            {
+              "slot": "r0c1",
+              "center": [
+                280,
+                120
+              ],
+              "present": true,
+              "defect_type": "discoloration",
+              "confidence": 0.891,
+              "bbox": [
+                220,
+                60,
+                120,
+                120
+              ]
+            },
+            {
+              "slot": "r0c2",
+              "center": [
+                440,
+                120
+              ],
+              "present": true,
+              "defect_type": "discoloration",
+              "confidence": 0.89,
+              "bbox": [
+                380,
+                60,
+                120,
+                120
+              ]
+            },
+            {
+              "slot": "r0c3",
+              "center": [
+                600,
+                120
+              ],
+              "present": true,
+              "defect_type": "discoloration",
+              "confidence": 0.861,
+              "bbox": [
+                540,
+                60,
+                120,
+                120
+              ]
+            },
+            {
+              "slot": "r1c0",
+              "center": [
+                120,
+                280
+              ],
+              "present": true,
+              "defect_type": "discoloration",
+              "confidence": 0.896,
+              "bbox": [
+                60,
+                220,
+                120,
+                120
+              ]
+            },
+            {
+              "slot": "r1c1",
+              "center": [
+                280,
+                280
+              ],
+              "present": true,
+              "defect_type": "discoloration",
+              "confidence": 0.868,
+              "bbox": [
+                220,
+                220,
+                120,
+                120
+              ]
+            },
+            {
+              "slot": "r1c2",
+              "center": [
+                440,
+                280
+              ],
+              "present": true,
+              "defect_type": "discoloration",
+              "confidence": 0.878,
+              "bbox": [
+                380,
+                220,
+                120,
+                120
+              ]
+            },
+            {
+              "slot": "r1c3",
+              "center": [
+                600,
+                280
+              ],
+              "present": true,
+              "defect_type": "discoloration",
+              "confidence": 0.888,
+              "bbox": [
+                540,
+                220,
+                120,
+                120
+              ]
+            },
+            {
+              "slot": "r2c0",
+              "center": [
+                120,
+                440
+              ],
+              "present": true,
+              "defect_type": "discoloration",
+              "confidence": 0.878,
+              "bbox": [
+                60,
+                380,
+                120,
+                120
+              ]
+            },
+            {
+              "slot": "r2c1",
+              "center": [
+                280,
+                440
+              ],
+              "present": true,
+              "defect_type": "discoloration",
+              "confidence": 0.876,
+              "bbox": [
+                220,
+                380,
+                120,
+                120
+              ]
+            },
+            {
+              "slot": "r2c2",
+              "center": [
+                440,
+                440
+              ],
+              "present": true,
+              "defect_type": "scratch",
+              "confidence": 0.369,
+              "bbox": [
+                380,
+                380,
+                120,
+                120
+              ]
+            },
+            {
+              "slot": "r2c3",
+              "center": [
+                600,
+                440
+              ],
+              "present": true,
+              "defect_type": "discoloration",
+              "confidence": 0.87,
+              "bbox": [
+                540,
+                380,
+                120,
+                120
+              ]
+            }
+          ],
+          "preprocessing_warnings": []
+        }
+      }
+    },
+    {
+      "stage": "action",
+      "agent": "ReporterAgent",
+      "output_image": "results/images/edge_noise_annotated.png"
+    }
+  ],
+  "final_decision": "FAIL",
+  "severity": "high"
+}

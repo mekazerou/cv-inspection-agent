@@ -1,0 +1,481 @@
+{
+  "input_file": "tray_002.png",
+  "pipeline": [
+    {
+      "stage": "perception",
+      "agent": "PerceptionAgent",
+      "message": {
+        "sender": "PerceptionAgent",
+        "image_file": "tray_002.png",
+        "preprocessing_warnings": [],
+        "detections": [
+          {
+            "slot": "r0c0",
+            "center": [
+              120,
+              120
+            ],
+            "present": true,
+            "defect_type": "none",
+            "confidence": 0.732,
+            "bbox": [
+              73,
+              78,
+              95,
+              84
+            ]
+          },
+          {
+            "slot": "r0c1",
+            "center": [
+              280,
+              120
+            ],
+            "present": true,
+            "defect_type": "none",
+            "confidence": 0.732,
+            "bbox": [
+              233,
+              78,
+              96,
+              84
+            ]
+          },
+          {
+            "slot": "r0c2",
+            "center": [
+              440,
+              120
+            ],
+            "present": true,
+            "defect_type": "misaligned",
+            "confidence": 0.758,
+            "bbox": [
+              380,
+              60,
+              72,
+              83
+            ]
+          },
+          {
+            "slot": "r0c3",
+            "center": [
+              600,
+              120
+            ],
+            "present": true,
+            "defect_type": "none",
+            "confidence": 0.731,
+            "bbox": [
+              553,
+              78,
+              95,
+              84
+            ]
+          },
+          {
+            "slot": "r1c0",
+            "center": [
+              120,
+              280
+            ],
+            "present": true,
+            "defect_type": "none",
+            "confidence": 0.731,
+            "bbox": [
+              73,
+              238,
+              96,
+              84
+            ]
+          },
+          {
+            "slot": "r1c1",
+            "center": [
+              280,
+              280
+            ],
+            "present": true,
+            "defect_type": "none",
+            "confidence": 0.732,
+            "bbox": [
+              233,
+              238,
+              95,
+              84
+            ]
+          },
+          {
+            "slot": "r1c2",
+            "center": [
+              440,
+              280
+            ],
+            "present": true,
+            "defect_type": "none",
+            "confidence": 0.732,
+            "bbox": [
+              393,
+              238,
+              95,
+              84
+            ]
+          },
+          {
+            "slot": "r1c3",
+            "center": [
+              600,
+              280
+            ],
+            "present": true,
+            "defect_type": "misaligned",
+            "confidence": 0.76,
+            "bbox": [
+              589,
+              256,
+              71,
+              84
+            ]
+          },
+          {
+            "slot": "r2c0",
+            "center": [
+              120,
+              440
+            ],
+            "present": true,
+            "defect_type": "none",
+            "confidence": 0.731,
+            "bbox": [
+              73,
+              398,
+              96,
+              84
+            ]
+          },
+          {
+            "slot": "r2c1",
+            "center": [
+              280,
+              440
+            ],
+            "present": false,
+            "defect_type": "missing",
+            "confidence": 0.9,
+            "bbox": null
+          },
+          {
+            "slot": "r2c2",
+            "center": [
+              440,
+              440
+            ],
+            "present": true,
+            "defect_type": "misaligned",
+            "confidence": 0.635,
+            "bbox": [
+              380,
+              383,
+              79,
+              84
+            ]
+          },
+          {
+            "slot": "r2c3",
+            "center": [
+              600,
+              440
+            ],
+            "present": false,
+            "defect_type": "missing",
+            "confidence": 0.9,
+            "bbox": null
+          }
+        ]
+      }
+    },
+    {
+      "stage": "reasoning",
+      "agent": "AnalystAgent",
+      "message": {
+        "sender": "AnalystAgent",
+        "image_file": "tray_002.png",
+        "decision": "FAIL",
+        "severity": "high",
+        "failing_slots": [
+          {
+            "slot": "r0c2",
+            "center": [
+              440,
+              120
+            ],
+            "present": true,
+            "defect_type": "misaligned",
+            "confidence": 0.758,
+            "bbox": [
+              380,
+              60,
+              72,
+              83
+            ]
+          },
+          {
+            "slot": "r1c3",
+            "center": [
+              600,
+              280
+            ],
+            "present": true,
+            "defect_type": "misaligned",
+            "confidence": 0.76,
+            "bbox": [
+              589,
+              256,
+              71,
+              84
+            ]
+          },
+          {
+            "slot": "r2c1",
+            "center": [
+              280,
+              440
+            ],
+            "present": false,
+            "defect_type": "missing",
+            "confidence": 0.9,
+            "bbox": null
+          },
+          {
+            "slot": "r2c2",
+            "center": [
+              440,
+              440
+            ],
+            "present": true,
+            "defect_type": "misaligned",
+            "confidence": 0.635,
+            "bbox": [
+              380,
+              383,
+              79,
+              84
+            ]
+          },
+          {
+            "slot": "r2c3",
+            "center": [
+              600,
+              440
+            ],
+            "present": false,
+            "defect_type": "missing",
+            "confidence": 0.9,
+            "bbox": null
+          }
+        ],
+        "reasoning": [
+          "Slot r0c2: item off expected position (conf=0.758) -- may self-correct.",
+          "Slot r1c3: item off expected position (conf=0.76) -- may self-correct.",
+          "Slot r2c1: item absent -- line stoppage risk.",
+          "Slot r2c2: item off expected position (conf=0.635) -- may self-correct.",
+          "Slot r2c3: item absent -- line stoppage risk."
+        ],
+        "perception_ref": {
+          "detections": [
+            {
+              "slot": "r0c0",
+              "center": [
+                120,
+                120
+              ],
+              "present": true,
+              "defect_type": "none",
+              "confidence": 0.732,
+              "bbox": [
+                73,
+                78,
+                95,
+                84
+              ]
+            },
+            {
+              "slot": "r0c1",
+              "center": [
+                280,
+                120
+              ],
+              "present": true,
+              "defect_type": "none",
+              "confidence": 0.732,
+              "bbox": [
+                233,
+                78,
+                96,
+                84
+              ]
+            },
+            {
+              "slot": "r0c2",
+              "center": [
+                440,
+                120
+              ],
+              "present": true,
+              "defect_type": "misaligned",
+              "confidence": 0.758,
+              "bbox": [
+                380,
+                60,
+                72,
+                83
+              ]
+            },
+            {
+              "slot": "r0c3",
+              "center": [
+                600,
+                120
+              ],
+              "present": true,
+              "defect_type": "none",
+              "confidence": 0.731,
+              "bbox": [
+                553,
+                78,
+                95,
+                84
+              ]
+            },
+            {
+              "slot": "r1c0",
+              "center": [
+                120,
+                280
+              ],
+              "present": true,
+              "defect_type": "none",
+              "confidence": 0.731,
+              "bbox": [
+                73,
+                238,
+                96,
+                84
+              ]
+            },
+            {
+              "slot": "r1c1",
+              "center": [
+                280,
+                280
+              ],
+              "present": true,
+              "defect_type": "none",
+              "confidence": 0.732,
+              "bbox": [
+                233,
+                238,
+                95,
+                84
+              ]
+            },
+            {
+              "slot": "r1c2",
+              "center": [
+                440,
+                280
+              ],
+              "present": true,
+              "defect_type": "none",
+              "confidence": 0.732,
+              "bbox": [
+                393,
+                238,
+                95,
+                84
+              ]
+            },
+            {
+              "slot": "r1c3",
+              "center": [
+                600,
+                280
+              ],
+              "present": true,
+              "defect_type": "misaligned",
+              "confidence": 0.76,
+              "bbox": [
+                589,
+                256,
+                71,
+                84
+              ]
+            },
+            {
+              "slot": "r2c0",
+              "center": [
+                120,
+                440
+              ],
+              "present": true,
+              "defect_type": "none",
+              "confidence": 0.731,
+              "bbox": [
+                73,
+                398,
+                96,
+                84
+              ]
+            },
+            {
+              "slot": "r2c1",
+              "center": [
+                280,
+                440
+              ],
+              "present": false,
+              "defect_type": "missing",
+              "confidence": 0.9,
+              "bbox": null
+            },
+            {
+              "slot": "r2c2",
+              "center": [
+                440,
+                440
+              ],
+              "present": true,
+              "defect_type": "misaligned",
+              "confidence": 0.635,
+              "bbox": [
+                380,
+                383,
+                79,
+                84
+              ]
+            },
+            {
+              "slot": "r2c3",
+              "center": [
+                600,
+                440
+              ],
+              "present": false,
+              "defect_type": "missing",
+              "confidence": 0.9,
+              "bbox": null
+            }
+          ],
+          "preprocessing_warnings": []
+        }
+      }
+    },
+    {
+      "stage": "action",
+      "agent": "ReporterAgent",
+      "output_image": "results/images/tray_002_annotated.png"
+    }
+  ],
+  "final_decision": "FAIL",
+  "severity": "high"
+}

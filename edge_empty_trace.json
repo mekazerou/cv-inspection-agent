@@ -1,0 +1,6 @@
+{
+  "input_file": "edge_empty.png",
+  "final_decision": "REJECTED",
+  "reason": "empty_frame",
+  "latency_sec": 0.0037
+}

@@ -1,0 +1,7 @@
+# Core CV / numerical stack
+opencv-python>=4.8,<5
+numpy>=1.24,<3
+
+# Used by scripts/evaluate.py for report formatting only
+# (no training frameworks required -- perception is classical CV,
+#  not a trained model, so there are no model-weight downloads)

@@ -1,0 +1,426 @@
+{
+  "input_file": "hard_faint_scratch.png",
+  "pipeline": [
+    {
+      "stage": "perception",
+      "agent": "PerceptionAgent",
+      "message": {
+        "sender": "PerceptionAgent",
+        "image_file": "hard_faint_scratch.png",
+        "preprocessing_warnings": [],
+        "detections": [
+          {
+            "slot": "r0c0",
+            "center": [
+              120,
+              120
+            ],
+            "present": true,
+            "defect_type": "none",
+            "confidence": 0.731,
+            "bbox": [
+              73,
+              78,
+              96,
+              84
+            ]
+          },
+          {
+            "slot": "r0c1",
+            "center": [
+              280,
+              120
+            ],
+            "present": true,
+            "defect_type": "none",
+            "confidence": 0.732,
+            "bbox": [
+              233,
+              78,
+              95,
+              84
+            ]
+          },
+          {
+            "slot": "r0c2",
+            "center": [
+              440,
+              120
+            ],
+            "present": true,
+            "defect_type": "none",
+            "confidence": 0.731,
+            "bbox": [
+              393,
+              78,
+              95,
+              84
+            ]
+          },
+          {
+            "slot": "r0c3",
+            "center": [
+              600,
+              120
+            ],
+            "present": true,
+            "defect_type": "none",
+            "confidence": 0.731,
+            "bbox": [
+              553,
+              78,
+              95,
+              84
+            ]
+          },
+          {
+            "slot": "r1c0",
+            "center": [
+              120,
+              280
+            ],
+            "present": true,
+            "defect_type": "none",
+            "confidence": 0.732,
+            "bbox": [
+              73,
+              238,
+              96,
+              84
+            ]
+          },
+          {
+            "slot": "r1c1",
+            "center": [
+              280,
+              280
+            ],
+            "present": true,
+            "defect_type": "none",
+            "confidence": 0.743,
+            "bbox": [
+              233,
+              238,
+              95,
+              84
+            ]
+          },
+          {
+            "slot": "r1c2",
+            "center": [
+              440,
+              280
+            ],
+            "present": true,
+            "defect_type": "none",
+            "confidence": 0.732,
+            "bbox": [
+              393,
+              238,
+              96,
+              84
+            ]
+          },
+          {
+            "slot": "r1c3",
+            "center": [
+              600,
+              280
+            ],
+            "present": true,
+            "defect_type": "none",
+            "confidence": 0.731,
+            "bbox": [
+              553,
+              238,
+              95,
+              84
+            ]
+          },
+          {
+            "slot": "r2c0",
+            "center": [
+              120,
+              440
+            ],
+            "present": true,
+            "defect_type": "none",
+            "confidence": 0.732,
+            "bbox": [
+              73,
+              398,
+              95,
+              84
+            ]
+          },
+          {
+            "slot": "r2c1",
+            "center": [
+              280,
+              440
+            ],
+            "present": true,
+            "defect_type": "none",
+            "confidence": 0.731,
+            "bbox": [
+              233,
+              398,
+              96,
+              84
+            ]
+          },
+          {
+            "slot": "r2c2",
+            "center": [
+              440,
+              440
+            ],
+            "present": true,
+            "defect_type": "none",
+            "confidence": 0.731,
+            "bbox": [
+              393,
+              398,
+              96,
+              84
+            ]
+          },
+          {
+            "slot": "r2c3",
+            "center": [
+              600,
+              440
+            ],
+            "present": true,
+            "defect_type": "none",
+            "confidence": 0.732,
+            "bbox": [
+              553,
+              398,
+              96,
+              84
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "stage": "reasoning",
+      "agent": "AnalystAgent",
+      "message": {
+        "sender": "AnalystAgent",
+        "image_file": "hard_faint_scratch.png",
+        "decision": "PASS",
+        "severity": "none",
+        "failing_slots": [],
+        "reasoning": [
+          "All slots match expected appearance and position -- no defects found."
+        ],
+        "perception_ref": {
+          "detections": [
+            {
+              "slot": "r0c0",
+              "center": [
+                120,
+                120
+              ],
+              "present": true,
+              "defect_type": "none",
+              "confidence": 0.731,
+              "bbox": [
+                73,
+                78,
+                96,
+                84
+              ]
+            },
+            {
+              "slot": "r0c1",
+              "center": [
+                280,
+                120
+              ],
+              "present": true,
+              "defect_type": "none",
+              "confidence": 0.732,
+              "bbox": [
+                233,
+                78,
+                95,
+                84
+              ]
+            },
+            {
+              "slot": "r0c2",
+              "center": [
+                440,
+                120
+              ],
+              "present": true,
+              "defect_type": "none",
+              "confidence": 0.731,
+              "bbox": [
+                393,
+                78,
+                95,
+                84
+              ]
+            },
+            {
+              "slot": "r0c3",
+              "center": [
+                600,
+                120
+              ],
+              "present": true,
+              "defect_type": "none",
+              "confidence": 0.731,
+              "bbox": [
+                553,
+                78,
+                95,
+                84
+              ]
+            },
+            {
+              "slot": "r1c0",
+              "center": [
+                120,
+                280
+              ],
+              "present": true,
+              "defect_type": "none",
+              "confidence": 0.732,
+              "bbox": [
+                73,
+                238,
+                96,
+                84
+              ]
+            },
+            {
+              "slot": "r1c1",
+              "center": [
+                280,
+                280
+              ],
+              "present": true,
+              "defect_type": "none",
+              "confidence": 0.743,
+              "bbox": [
+                233,
+                238,
+                95,
+                84
+              ]
+            },
+            {
+              "slot": "r1c2",
+              "center": [
+                440,
+                280
+              ],
+              "present": true,
+              "defect_type": "none",
+              "confidence": 0.732,
+              "bbox": [
+                393,
+                238,
+                96,
+                84
+              ]
+            },
+            {
+              "slot": "r1c3",
+              "center": [
+                600,
+                280
+              ],
+              "present": true,
+              "defect_type": "none",
+              "confidence": 0.731,
+              "bbox": [
+                553,
+                238,
+                95,
+                84
+              ]
+            },
+            {
+              "slot": "r2c0",
+              "center": [
+                120,
+                440
+              ],
+              "present": true,
+              "defect_type": "none",
+              "confidence": 0.732,
+              "bbox": [
+                73,
+                398,
+                95,
+                84
+              ]
+            },
+            {
+              "slot": "r2c1",
+              "center": [
+                280,
+                440
+              ],
+              "present": true,
+              "defect_type": "none",
+              "confidence": 0.731,
+              "bbox": [
+                233,
+                398,
+                96,
+                84
+              ]
+            },
+            {
+              "slot": "r2c2",
+              "center": [
+                440,
+                440
+              ],
+              "present": true,
+              "defect_type": "none",
+              "confidence": 0.731,
+              "bbox": [
+                393,
+                398,
+                96,
+                84
+              ]
+            },
+            {
+              "slot": "r2c3",
+              "center": [
+                600,
+                440
+              ],
+              "present": true,
+              "defect_type": "none",
+              "confidence": 0.732,
+              "bbox": [
+                553,
+                398,
+                96,
+                84
+              ]
+            }
+          ],
+          "preprocessing_warnings": []
+        }
+      }
+    },
+    {
+      "stage": "action",
+      "agent": "ReporterAgent",
+      "output_image": "results/images/hard_faint_scratch_annotated.png"
+    }
+  ],
+  "final_decision": "PASS",
+  "severity": "none"
+}

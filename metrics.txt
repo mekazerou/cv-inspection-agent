@@ -1,0 +1,70 @@
+======================================================================
+COMPONENT-LEVEL METRICS (CV defect classification)
+======================================================================
+class           precision    recall        f1   support
+ok                   0.97      1.00      0.99       112
+missing              1.00      1.00      1.00        33
+scratch              1.00      0.97      0.98        33
+discoloration        1.00      0.97      0.98        32
+misaligned           1.00      0.97      0.98        30
+
+macro F1 (classes with support>0): 0.988
+total slots evaluated: 240
+
+Confusion matrix (rows=ground truth, cols=predicted):
+                       ok   missing   scratch  discolor  misalign
+ok                    112         0         0         0         0
+missing                 0        33         0         0         0
+scratch                 1         0        32         0         0
+discoloration           1         0         0        31         0
+misaligned              1         0         0         0        29
+
+======================================================================
+SYSTEM-LEVEL METRICS (agent end-to-end)
+======================================================================
+Task success rate: 17/20 = 85.0%
+  (REVIEW counted as success when ground truth expected FAIL,
+   since the agent correctly flagged a real problem for human review)
+
+file                  expected    actual  result
+tray_000.png              FAIL      FAIL      OK
+tray_001.png              FAIL      FAIL      OK
+tray_002.png              FAIL      FAIL      OK
+tray_003.png              FAIL      FAIL      OK
+tray_004.png              FAIL      FAIL      OK
+tray_005.png              FAIL      FAIL      OK
+tray_006.png              FAIL      FAIL      OK
+tray_007.png              FAIL      FAIL      OK
+tray_008.png              FAIL      FAIL      OK
+tray_009.png              FAIL      FAIL      OK
+tray_010.png              FAIL      FAIL      OK
+tray_011.png              FAIL      FAIL      OK
+tray_012.png              FAIL      FAIL      OK
+tray_013.png              FAIL      FAIL      OK
+tray_014.png              FAIL      FAIL      OK
+tray_015.png              FAIL      FAIL      OK
+tray_016.png              FAIL      FAIL      OK
+hard_faint_scratch.png      FAIL      PASS    MISS
+hard_subtle_discoloration.png      FAIL      PASS    MISS
+hard_small_misalignment.png      FAIL      PASS    MISS
+
+Robustness (edge cases handled without crashing): 4/4
+file                        type     outcome         reason
+edge_blurry.png           blurry        FAIL              -
+edge_empty.png             empty    REJECTED    empty_frame
+edge_noise.png             noise        FAIL              -
+corrupt_file.png    corrupt_file    REJECTED     unreadable
+
+Avg latency per image: 162.1 ms (min 0.4 ms, max 363.8 ms)
+
+======================================================================
+FAILURE ANALYSIS (required: explain WHY, not just that it failed)
+
+- hard_faint_scratch.png: expected FAIL, got PASS
+    slot r1c1: predicted=ok (conf=0.743), true=scratch -- likely threshold/lighting edge case
+
+- hard_subtle_discoloration.png: expected FAIL, got PASS
+    slot r1c1: predicted=ok (conf=0.681), true=discoloration -- likely threshold/lighting edge case
+
+- hard_small_misalignment.png: expected FAIL, got PASS
+    slot r1c1: predicted=ok (conf=0.642), true=misaligned -- likely threshold/lighting edge case

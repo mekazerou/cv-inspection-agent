@@ -1,0 +1,534 @@
+{
+  "input_file": "tray_009.png",
+  "pipeline": [
+    {
+      "stage": "perception",
+      "agent": "PerceptionAgent",
+      "message": {
+        "sender": "PerceptionAgent",
+        "image_file": "tray_009.png",
+        "preprocessing_warnings": [],
+        "detections": [
+          {
+            "slot": "r0c0",
+            "center": [
+              120,
+              120
+            ],
+            "present": true,
+            "defect_type": "none",
+            "confidence": 0.731,
+            "bbox": [
+              73,
+              78,
+              95,
+              84
+            ]
+          },
+          {
+            "slot": "r0c1",
+            "center": [
+              280,
+              120
+            ],
+            "present": true,
+            "defect_type": "discoloration",
+            "confidence": 0.867,
+            "bbox": [
+              233,
+              78,
+              96,
+              84
+            ]
+          },
+          {
+            "slot": "r0c2",
+            "center": [
+              440,
+              120
+            ],
+            "present": true,
+            "defect_type": "none",
+            "confidence": 0.731,
+            "bbox": [
+              393,
+              78,
+              96,
+              84
+            ]
+          },
+          {
+            "slot": "r0c3",
+            "center": [
+              600,
+              120
+            ],
+            "present": false,
+            "defect_type": "missing",
+            "confidence": 0.9,
+            "bbox": null
+          },
+          {
+            "slot": "r1c0",
+            "center": [
+              120,
+              280
+            ],
+            "present": true,
+            "defect_type": "discoloration",
+            "confidence": 0.867,
+            "bbox": [
+              73,
+              238,
+              95,
+              84
+            ]
+          },
+          {
+            "slot": "r1c1",
+            "center": [
+              280,
+              280
+            ],
+            "present": true,
+            "defect_type": "discoloration",
+            "confidence": 0.867,
+            "bbox": [
+              233,
+              238,
+              95,
+              84
+            ]
+          },
+          {
+            "slot": "r1c2",
+            "center": [
+              440,
+              280
+            ],
+            "present": true,
+            "defect_type": "misaligned",
+            "confidence": 0.77,
+            "bbox": [
+              430,
+              256,
+              70,
+              84
+            ]
+          },
+          {
+            "slot": "r1c3",
+            "center": [
+              600,
+              280
+            ],
+            "present": true,
+            "defect_type": "misaligned",
+            "confidence": 0.621,
+            "bbox": [
+              581,
+              252,
+              79,
+              84
+            ]
+          },
+          {
+            "slot": "r2c0",
+            "center": [
+              120,
+              440
+            ],
+            "present": true,
+            "defect_type": "none",
+            "confidence": 0.731,
+            "bbox": [
+              73,
+              398,
+              96,
+              84
+            ]
+          },
+          {
+            "slot": "r2c1",
+            "center": [
+              280,
+              440
+            ],
+            "present": true,
+            "defect_type": "misaligned",
+            "confidence": 0.74,
+            "bbox": [
+              220,
+              380,
+              73,
+              84
+            ]
+          },
+          {
+            "slot": "r2c2",
+            "center": [
+              440,
+              440
+            ],
+            "present": false,
+            "defect_type": "missing",
+            "confidence": 0.9,
+            "bbox": null
+          },
+          {
+            "slot": "r2c3",
+            "center": [
+              600,
+              440
+            ],
+            "present": false,
+            "defect_type": "missing",
+            "confidence": 0.9,
+            "bbox": null
+          }
+        ]
+      }
+    },
+    {
+      "stage": "reasoning",
+      "agent": "AnalystAgent",
+      "message": {
+        "sender": "AnalystAgent",
+        "image_file": "tray_009.png",
+        "decision": "FAIL",
+        "severity": "high",
+        "failing_slots": [
+          {
+            "slot": "r0c1",
+            "center": [
+              280,
+              120
+            ],
+            "present": true,
+            "defect_type": "discoloration",
+            "confidence": 0.867,
+            "bbox": [
+              233,
+              78,
+              96,
+              84
+            ]
+          },
+          {
+            "slot": "r0c3",
+            "center": [
+              600,
+              120
+            ],
+            "present": false,
+            "defect_type": "missing",
+            "confidence": 0.9,
+            "bbox": null
+          },
+          {
+            "slot": "r1c0",
+            "center": [
+              120,
+              280
+            ],
+            "present": true,
+            "defect_type": "discoloration",
+            "confidence": 0.867,
+            "bbox": [
+              73,
+              238,
+              95,
+              84
+            ]
+          },
+          {
+            "slot": "r1c1",
+            "center": [
+              280,
+              280
+            ],
+            "present": true,
+            "defect_type": "discoloration",
+            "confidence": 0.867,
+            "bbox": [
+              233,
+              238,
+              95,
+              84
+            ]
+          },
+          {
+            "slot": "r1c2",
+            "center": [
+              440,
+              280
+            ],
+            "present": true,
+            "defect_type": "misaligned",
+            "confidence": 0.77,
+            "bbox": [
+              430,
+              256,
+              70,
+              84
+            ]
+          },
+          {
+            "slot": "r1c3",
+            "center": [
+              600,
+              280
+            ],
+            "present": true,
+            "defect_type": "misaligned",
+            "confidence": 0.621,
+            "bbox": [
+              581,
+              252,
+              79,
+              84
+            ]
+          },
+          {
+            "slot": "r2c1",
+            "center": [
+              280,
+              440
+            ],
+            "present": true,
+            "defect_type": "misaligned",
+            "confidence": 0.74,
+            "bbox": [
+              220,
+              380,
+              73,
+              84
+            ]
+          },
+          {
+            "slot": "r2c2",
+            "center": [
+              440,
+              440
+            ],
+            "present": false,
+            "defect_type": "missing",
+            "confidence": 0.9,
+            "bbox": null
+          },
+          {
+            "slot": "r2c3",
+            "center": [
+              600,
+              440
+            ],
+            "present": false,
+            "defect_type": "missing",
+            "confidence": 0.9,
+            "bbox": null
+          }
+        ],
+        "reasoning": [
+          "Slot r0c1: color deviates from reference (conf=0.867) -- route to human review.",
+          "Slot r0c3: item absent -- line stoppage risk.",
+          "Slot r1c0: color deviates from reference (conf=0.867) -- route to human review.",
+          "Slot r1c1: color deviates from reference (conf=0.867) -- route to human review.",
+          "Slot r1c2: item off expected position (conf=0.77) -- may self-correct.",
+          "Slot r1c3: item off expected position (conf=0.621) -- may self-correct.",
+          "Slot r2c1: item off expected position (conf=0.74) -- may self-correct.",
+          "Slot r2c2: item absent -- line stoppage risk.",
+          "Slot r2c3: item absent -- line stoppage risk."
+        ],
+        "perception_ref": {
+          "detections": [
+            {
+              "slot": "r0c0",
+              "center": [
+                120,
+                120
+              ],
+              "present": true,
+              "defect_type": "none",
+              "confidence": 0.731,
+              "bbox": [
+                73,
+                78,
+                95,
+                84
+              ]
+            },
+            {
+              "slot": "r0c1",
+              "center": [
+                280,
+                120
+              ],
+              "present": true,
+              "defect_type": "discoloration",
+              "confidence": 0.867,
+              "bbox": [
+                233,
+                78,
+                96,
+                84
+              ]
+            },
+            {
+              "slot": "r0c2",
+              "center": [
+                440,
+                120
+              ],
+              "present": true,
+              "defect_type": "none",
+              "confidence": 0.731,
+              "bbox": [
+                393,
+                78,
+                96,
+                84
+              ]
+            },
+            {
+              "slot": "r0c3",
+              "center": [
+                600,
+                120
+              ],
+              "present": false,
+              "defect_type": "missing",
+              "confidence": 0.9,
+              "bbox": null
+            },
+            {
+              "slot": "r1c0",
+              "center": [
+                120,
+                280
+              ],
+              "present": true,
+              "defect_type": "discoloration",
+              "confidence": 0.867,
+              "bbox": [
+                73,
+                238,
+                95,
+                84
+              ]
+            },
+            {
+              "slot": "r1c1",
+              "center": [
+                280,
+                280
+              ],
+              "present": true,
+              "defect_type": "discoloration",
+              "confidence": 0.867,
+              "bbox": [
+                233,
+                238,
+                95,
+                84
+              ]
+            },
+            {
+              "slot": "r1c2",
+              "center": [
+                440,
+                280
+              ],
+              "present": true,
+              "defect_type": "misaligned",
+              "confidence": 0.77,
+              "bbox": [
+                430,
+                256,
+                70,
+                84
+              ]
+            },
+            {
+              "slot": "r1c3",
+              "center": [
+                600,
+                280
+              ],
+              "present": true,
+              "defect_type": "misaligned",
+              "confidence": 0.621,
+              "bbox": [
+                581,
+                252,
+                79,
+                84
+              ]
+            },
+            {
+              "slot": "r2c0",
+              "center": [
+                120,
+                440
+              ],
+              "present": true,
+              "defect_type": "none",
+              "confidence": 0.731,
+              "bbox": [
+                73,
+                398,
+                96,
+                84
+              ]
+            },
+            {
+              "slot": "r2c1",
+              "center": [
+                280,
+                440
+              ],
+              "present": true,
+              "defect_type": "misaligned",
+              "confidence": 0.74,
+              "bbox": [
+                220,
+                380,
+                73,
+                84
+              ]
+            },
+            {
+              "slot": "r2c2",
+              "center": [
+                440,
+                440
+              ],
+              "present": false,
+              "defect_type": "missing",
+              "confidence": 0.9,
+              "bbox": null
+            },
+            {
+              "slot": "r2c3",
+              "center": [
+                600,
+                440
+              ],
+              "present": false,
+              "defect_type": "missing",
+              "confidence": 0.9,
+              "bbox": null
+            }
+          ],
+          "preprocessing_warnings": []
+        }
+      }
+    },
+    {
+      "stage": "action",
+      "agent": "ReporterAgent",
+      "output_image": "results/images/tray_009_annotated.png"
+    }
+  ],
+  "final_decision": "FAIL",
+  "severity": "high"
+}

@@ -1,0 +1,454 @@
+{
+  "input_file": "edge_blurry.png",
+  "pipeline": [
+    {
+      "stage": "perception",
+      "agent": "PerceptionAgent",
+      "message": {
+        "sender": "PerceptionAgent",
+        "image_file": "edge_blurry.png",
+        "preprocessing_warnings": [
+          "low_sharpness (laplacian_var=0.6)"
+        ],
+        "detections": [
+          {
+            "slot": "r0c0",
+            "center": [
+              120,
+              120
+            ],
+            "present": false,
+            "defect_type": "missing",
+            "confidence": 0.9,
+            "bbox": null
+          },
+          {
+            "slot": "r0c1",
+            "center": [
+              280,
+              120
+            ],
+            "present": false,
+            "defect_type": "missing",
+            "confidence": 0.9,
+            "bbox": null
+          },
+          {
+            "slot": "r0c2",
+            "center": [
+              440,
+              120
+            ],
+            "present": false,
+            "defect_type": "missing",
+            "confidence": 0.9,
+            "bbox": null
+          },
+          {
+            "slot": "r0c3",
+            "center": [
+              600,
+              120
+            ],
+            "present": false,
+            "defect_type": "missing",
+            "confidence": 0.9,
+            "bbox": null
+          },
+          {
+            "slot": "r1c0",
+            "center": [
+              120,
+              280
+            ],
+            "present": false,
+            "defect_type": "missing",
+            "confidence": 0.9,
+            "bbox": null
+          },
+          {
+            "slot": "r1c1",
+            "center": [
+              280,
+              280
+            ],
+            "present": false,
+            "defect_type": "missing",
+            "confidence": 0.9,
+            "bbox": null
+          },
+          {
+            "slot": "r1c2",
+            "center": [
+              440,
+              280
+            ],
+            "present": false,
+            "defect_type": "missing",
+            "confidence": 0.9,
+            "bbox": null
+          },
+          {
+            "slot": "r1c3",
+            "center": [
+              600,
+              280
+            ],
+            "present": false,
+            "defect_type": "missing",
+            "confidence": 0.9,
+            "bbox": null
+          },
+          {
+            "slot": "r2c0",
+            "center": [
+              120,
+              440
+            ],
+            "present": false,
+            "defect_type": "missing",
+            "confidence": 0.9,
+            "bbox": null
+          },
+          {
+            "slot": "r2c1",
+            "center": [
+              280,
+              440
+            ],
+            "present": false,
+            "defect_type": "missing",
+            "confidence": 0.9,
+            "bbox": null
+          },
+          {
+            "slot": "r2c2",
+            "center": [
+              440,
+              440
+            ],
+            "present": false,
+            "defect_type": "missing",
+            "confidence": 0.9,
+            "bbox": null
+          },
+          {
+            "slot": "r2c3",
+            "center": [
+              600,
+              440
+            ],
+            "present": false,
+            "defect_type": "missing",
+            "confidence": 0.9,
+            "bbox": null
+          }
+        ]
+      }
+    },
+    {
+      "stage": "reasoning",
+      "agent": "AnalystAgent",
+      "message": {
+        "sender": "AnalystAgent",
+        "image_file": "edge_blurry.png",
+        "decision": "FAIL",
+        "severity": "high",
+        "failing_slots": [
+          {
+            "slot": "r0c0",
+            "center": [
+              120,
+              120
+            ],
+            "present": false,
+            "defect_type": "missing",
+            "confidence": 0.9,
+            "bbox": null
+          },
+          {
+            "slot": "r0c1",
+            "center": [
+              280,
+              120
+            ],
+            "present": false,
+            "defect_type": "missing",
+            "confidence": 0.9,
+            "bbox": null
+          },
+          {
+            "slot": "r0c2",
+            "center": [
+              440,
+              120
+            ],
+            "present": false,
+            "defect_type": "missing",
+            "confidence": 0.9,
+            "bbox": null
+          },
+          {
+            "slot": "r0c3",
+            "center": [
+              600,
+              120
+            ],
+            "present": false,
+            "defect_type": "missing",
+            "confidence": 0.9,
+            "bbox": null
+          },
+          {
+            "slot": "r1c0",
+            "center": [
+              120,
+              280
+            ],
+            "present": false,
+            "defect_type": "missing",
+            "confidence": 0.9,
+            "bbox": null
+          },
+          {
+            "slot": "r1c1",
+            "center": [
+              280,
+              280
+            ],
+            "present": false,
+            "defect_type": "missing",
+            "confidence": 0.9,
+            "bbox": null
+          },
+          {
+            "slot": "r1c2",
+            "center": [
+              440,
+              280
+            ],
+            "present": false,
+            "defect_type": "missing",
+            "confidence": 0.9,
+            "bbox": null
+          },
+          {
+            "slot": "r1c3",
+            "center": [
+              600,
+              280
+            ],
+            "present": false,
+            "defect_type": "missing",
+            "confidence": 0.9,
+            "bbox": null
+          },
+          {
+            "slot": "r2c0",
+            "center": [
+              120,
+              440
+            ],
+            "present": false,
+            "defect_type": "missing",
+            "confidence": 0.9,
+            "bbox": null
+          },
+          {
+            "slot": "r2c1",
+            "center": [
+              280,
+              440
+            ],
+            "present": false,
+            "defect_type": "missing",
+            "confidence": 0.9,
+            "bbox": null
+          },
+          {
+            "slot": "r2c2",
+            "center": [
+              440,
+              440
+            ],
+            "present": false,
+            "defect_type": "missing",
+            "confidence": 0.9,
+            "bbox": null
+          },
+          {
+            "slot": "r2c3",
+            "center": [
+              600,
+              440
+            ],
+            "present": false,
+            "defect_type": "missing",
+            "confidence": 0.9,
+            "bbox": null
+          }
+        ],
+        "reasoning": [
+          "Slot r0c0: item absent -- line stoppage risk.",
+          "Slot r0c1: item absent -- line stoppage risk.",
+          "Slot r0c2: item absent -- line stoppage risk.",
+          "Slot r0c3: item absent -- line stoppage risk.",
+          "Slot r1c0: item absent -- line stoppage risk.",
+          "Slot r1c1: item absent -- line stoppage risk.",
+          "Slot r1c2: item absent -- line stoppage risk.",
+          "Slot r1c3: item absent -- line stoppage risk.",
+          "Slot r2c0: item absent -- line stoppage risk.",
+          "Slot r2c1: item absent -- line stoppage risk.",
+          "Slot r2c2: item absent -- line stoppage risk.",
+          "Slot r2c3: item absent -- line stoppage risk."
+        ],
+        "perception_ref": {
+          "detections": [
+            {
+              "slot": "r0c0",
+              "center": [
+                120,
+                120
+              ],
+              "present": false,
+              "defect_type": "missing",
+              "confidence": 0.9,
+              "bbox": null
+            },
+            {
+              "slot": "r0c1",
+              "center": [
+                280,
+                120
+              ],
+              "present": false,
+              "defect_type": "missing",
+              "confidence": 0.9,
+              "bbox": null
+            },
+            {
+              "slot": "r0c2",
+              "center": [
+                440,
+                120
+              ],
+              "present": false,
+              "defect_type": "missing",
+              "confidence": 0.9,
+              "bbox": null
+            },
+            {
+              "slot": "r0c3",
+              "center": [
+                600,
+                120
+              ],
+              "present": false,
+              "defect_type": "missing",
+              "confidence": 0.9,
+              "bbox": null
+            },
+            {
+              "slot": "r1c0",
+              "center": [
+                120,
+                280
+              ],
+              "present": false,
+              "defect_type": "missing",
+              "confidence": 0.9,
+              "bbox": null
+            },
+            {
+              "slot": "r1c1",
+              "center": [
+                280,
+                280
+              ],
+              "present": false,
+              "defect_type": "missing",
+              "confidence": 0.9,
+              "bbox": null
+            },
+            {
+              "slot": "r1c2",
+              "center": [
+                440,
+                280
+              ],
+              "present": false,
+              "defect_type": "missing",
+              "confidence": 0.9,
+              "bbox": null
+            },
+            {
+              "slot": "r1c3",
+              "center": [
+                600,
+                280
+              ],
+              "present": false,
+              "defect_type": "missing",
+              "confidence": 0.9,
+              "bbox": null
+            },
+            {
+              "slot": "r2c0",
+              "center": [
+                120,
+                440
+              ],
+              "present": false,
+              "defect_type": "missing",
+              "confidence": 0.9,
+              "bbox": null
+            },
+            {
+              "slot": "r2c1",
+              "center": [
+                280,
+                440
+              ],
+              "present": false,
+              "defect_type": "missing",
+              "confidence": 0.9,
+              "bbox": null
+            },
+            {
+              "slot": "r2c2",
+              "center": [
+                440,
+                440
+              ],
+              "present": false,
+              "defect_type": "missing",
+              "confidence": 0.9,
+              "bbox": null
+            },
+            {
+              "slot": "r2c3",
+              "center": [
+                600,
+                440
+              ],
+              "present": false,
+              "defect_type": "missing",
+              "confidence": 0.9,
+              "bbox": null
+            }
+          ],
+          "preprocessing_warnings": [
+            "low_sharpness (laplacian_var=0.6)"
+          ]
+        }
+      }
+    },
+    {
+      "stage": "action",
+      "agent": "ReporterAgent",
+      "output_image": "results/images/edge_blurry_annotated.png"
+    }
+  ],
+  "final_decision": "FAIL",
+  "severity": "high"
+}

@@ -1,0 +1,2066 @@
+[
+  {
+    "file": "tray_000.png",
+    "labels": [
+      {
+        "slot": "r0c0",
+        "center": [
+          120,
+          120
+        ],
+        "ground_truth": "missing"
+      },
+      {
+        "slot": "r0c1",
+        "center": [
+          280,
+          120
+        ],
+        "ground_truth": "ok"
+      },
+      {
+        "slot": "r0c2",
+        "center": [
+          440,
+          120
+        ],
+        "ground_truth": "ok"
+      },
+      {
+        "slot": "r0c3",
+        "center": [
+          600,
+          120
+        ],
+        "ground_truth": "ok"
+      },
+      {
+        "slot": "r1c0",
+        "center": [
+          120,
+          280
+        ],
+        "ground_truth": "misaligned"
+      },
+      {
+        "slot": "r1c1",
+        "center": [
+          280,
+          280
+        ],
+        "ground_truth": "misaligned"
+      },
+      {
+        "slot": "r1c2",
+        "center": [
+          440,
+          280
+        ],
+        "ground_truth": "scratch"
+      },
+      {
+        "slot": "r1c3",
+        "center": [
+          600,
+          280
+        ],
+        "ground_truth": "ok"
+      },
+      {
+        "slot": "r2c0",
+        "center": [
+          120,
+          440
+        ],
+        "ground_truth": "misaligned"
+      },
+      {
+        "slot": "r2c1",
+        "center": [
+          280,
+          440
+        ],
+        "ground_truth": "discoloration"
+      },
+      {
+        "slot": "r2c2",
+        "center": [
+          440,
+          440
+        ],
+        "ground_truth": "discoloration"
+      },
+      {
+        "slot": "r2c3",
+        "center": [
+          600,
+          440
+        ],
+        "ground_truth": "ok"
+      }
+    ],
+    "expected_decision": "FAIL"
+  },
+  {
+    "file": "tray_001.png",
+    "labels": [
+      {
+        "slot": "r0c0",
+        "center": [
+          120,
+          120
+        ],
+        "ground_truth": "ok"
+      },
+      {
+        "slot": "r0c1",
+        "center": [
+          280,
+          120
+        ],
+        "ground_truth": "discoloration"
+      },
+      {
+        "slot": "r0c2",
+        "center": [
+          440,
+          120
+        ],
+        "ground_truth": "missing"
+      },
+      {
+        "slot": "r0c3",
+        "center": [
+          600,
+          120
+        ],
+        "ground_truth": "misaligned"
+      },
+      {
+        "slot": "r1c0",
+        "center": [
+          120,
+          280
+        ],
+        "ground_truth": "misaligned"
+      },
+      {
+        "slot": "r1c1",
+        "center": [
+          280,
+          280
+        ],
+        "ground_truth": "ok"
+      },
+      {
+        "slot": "r1c2",
+        "center": [
+          440,
+          280
+        ],
+        "ground_truth": "ok"
+      },
+      {
+        "slot": "r1c3",
+        "center": [
+          600,
+          280
+        ],
+        "ground_truth": "ok"
+      },
+      {
+        "slot": "r2c0",
+        "center": [
+          120,
+          440
+        ],
+        "ground_truth": "ok"
+      },
+      {
+        "slot": "r2c1",
+        "center": [
+          280,
+          440
+        ],
+        "ground_truth": "missing"
+      },
+      {
+        "slot": "r2c2",
+        "center": [
+          440,
+          440
+        ],
+        "ground_truth": "discoloration"
+      },
+      {
+        "slot": "r2c3",
+        "center": [
+          600,
+          440
+        ],
+        "ground_truth": "ok"
+      }
+    ],
+    "expected_decision": "FAIL"
+  },
+  {
+    "file": "tray_002.png",
+    "labels": [
+      {
+        "slot": "r0c0",
+        "center": [
+          120,
+          120
+        ],
+        "ground_truth": "ok"
+      },
+      {
+        "slot": "r0c1",
+        "center": [
+          280,
+          120
+        ],
+        "ground_truth": "ok"
+      },
+      {
+        "slot": "r0c2",
+        "center": [
+          440,
+          120
+        ],
+        "ground_truth": "misaligned"
+      },
+      {
+        "slot": "r0c3",
+        "center": [
+          600,
+          120
+        ],
+        "ground_truth": "ok"
+      },
+      {
+        "slot": "r1c0",
+        "center": [
+          120,
+          280
+        ],
+        "ground_truth": "ok"
+      },
+      {
+        "slot": "r1c1",
+        "center": [
+          280,
+          280
+        ],
+        "ground_truth": "ok"
+      },
+      {
+        "slot": "r1c2",
+        "center": [
+          440,
+          280
+        ],
+        "ground_truth": "ok"
+      },
+      {
+        "slot": "r1c3",
+        "center": [
+          600,
+          280
+        ],
+        "ground_truth": "misaligned"
+      },
+      {
+        "slot": "r2c0",
+        "center": [
+          120,
+          440
+        ],
+        "ground_truth": "ok"
+      },
+      {
+        "slot": "r2c1",
+        "center": [
+          280,
+          440
+        ],
+        "ground_truth": "missing"
+      },
+      {
+        "slot": "r2c2",
+        "center": [
+          440,
+          440
+        ],
+        "ground_truth": "misaligned"
+      },
+      {
+        "slot": "r2c3",
+        "center": [
+          600,
+          440
+        ],
+        "ground_truth": "missing"
+      }
+    ],
+    "expected_decision": "FAIL"
+  },
+  {
+    "file": "tray_003.png",
+    "labels": [
+      {
+        "slot": "r0c0",
+        "center": [
+          120,
+          120
+        ],
+        "ground_truth": "ok"
+      },
+      {
+        "slot": "r0c1",
+        "center": [
+          280,
+          120
+        ],
+        "ground_truth": "scratch"
+      },
+      {
+        "slot": "r0c2",
+        "center": [
+          440,
+          120
+        ],
+        "ground_truth": "missing"
+      },
+      {
+        "slot": "r0c3",
+        "center": [
+          600,
+          120
+        ],
+        "ground_truth": "scratch"
+      },
+      {
+        "slot": "r1c0",
+        "center": [
+          120,
+          280
+        ],
+        "ground_truth": "discoloration"
+      },
+      {
+        "slot": "r1c1",
+        "center": [
+          280,
+          280
+        ],
+        "ground_truth": "scratch"
+      },
+      {
+        "slot": "r1c2",
+        "center": [
+          440,
+          280
+        ],
+        "ground_truth": "ok"
+      },
+      {
+        "slot": "r1c3",
+        "center": [
+          600,
+          280
+        ],
+        "ground_truth": "scratch"
+      },
+      {
+        "slot": "r2c0",
+        "center": [
+          120,
+          440
+        ],
+        "ground_truth": "discoloration"
+      },
+      {
+        "slot": "r2c1",
+        "center": [
+          280,
+          440
+        ],
+        "ground_truth": "misaligned"
+      },
+      {
+        "slot": "r2c2",
+        "center": [
+          440,
+          440
+        ],
+        "ground_truth": "missing"
+      },
+      {
+        "slot": "r2c3",
+        "center": [
+          600,
+          440
+        ],
+        "ground_truth": "ok"
+      }
+    ],
+    "expected_decision": "FAIL"
+  },
+  {
+    "file": "tray_004.png",
+    "labels": [
+      {
+        "slot": "r0c0",
+        "center": [
+          120,
+          120
+        ],
+        "ground_truth": "misaligned"
+      },
+      {
+        "slot": "r0c1",
+        "center": [
+          280,
+          120
+        ],
+        "ground_truth": "ok"
+      },
+      {
+        "slot": "r0c2",
+        "center": [
+          440,
+          120
+        ],
+        "ground_truth": "misaligned"
+      },
+      {
+        "slot": "r0c3",
+        "center": [
+          600,
+          120
+        ],
+        "ground_truth": "missing"
+      },
+      {
+        "slot": "r1c0",
+        "center": [
+          120,
+          280
+        ],
+        "ground_truth": "discoloration"
+      },
+      {
+        "slot": "r1c1",
+        "center": [
+          280,
+          280
+        ],
+        "ground_truth": "ok"
+      },
+      {
+        "slot": "r1c2",
+        "center": [
+          440,
+          280
+        ],
+        "ground_truth": "ok"
+      },
+      {
+        "slot": "r1c3",
+        "center": [
+          600,
+          280
+        ],
+        "ground_truth": "ok"
+      },
+      {
+        "slot": "r2c0",
+        "center": [
+          120,
+          440
+        ],
+        "ground_truth": "missing"
+      },
+      {
+        "slot": "r2c1",
+        "center": [
+          280,
+          440
+        ],
+        "ground_truth": "misaligned"
+      },
+      {
+        "slot": "r2c2",
+        "center": [
+          440,
+          440
+        ],
+        "ground_truth": "scratch"
+      },
+      {
+        "slot": "r2c3",
+        "center": [
+          600,
+          440
+        ],
+        "ground_truth": "missing"
+      }
+    ],
+    "expected_decision": "FAIL"
+  },
+  {
+    "file": "tray_005.png",
+    "labels": [
+      {
+        "slot": "r0c0",
+        "center": [
+          120,
+          120
+        ],
+        "ground_truth": "scratch"
+      },
+      {
+        "slot": "r0c1",
+        "center": [
+          280,
+          120
+        ],
+        "ground_truth": "ok"
+      },
+      {
+        "slot": "r0c2",
+        "center": [
+          440,
+          120
+        ],
+        "ground_truth": "discoloration"
+      },
+      {
+        "slot": "r0c3",
+        "center": [
+          600,
+          120
+        ],
+        "ground_truth": "ok"
+      },
+      {
+        "slot": "r1c0",
+        "center": [
+          120,
+          280
+        ],
+        "ground_truth": "misaligned"
+      },
+      {
+        "slot": "r1c1",
+        "center": [
+          280,
+          280
+        ],
+        "ground_truth": "discoloration"
+      },
+      {
+        "slot": "r1c2",
+        "center": [
+          440,
+          280
+        ],
+        "ground_truth": "ok"
+      },
+      {
+        "slot": "r1c3",
+        "center": [
+          600,
+          280
+        ],
+        "ground_truth": "misaligned"
+      },
+      {
+        "slot": "r2c0",
+        "center": [
+          120,
+          440
+        ],
+        "ground_truth": "discoloration"
+      },
+      {
+        "slot": "r2c1",
+        "center": [
+          280,
+          440
+        ],
+        "ground_truth": "ok"
+      },
+      {
+        "slot": "r2c2",
+        "center": [
+          440,
+          440
+        ],
+        "ground_truth": "ok"
+      },
+      {
+        "slot": "r2c3",
+        "center": [
+          600,
+          440
+        ],
+        "ground_truth": "missing"
+      }
+    ],
+    "expected_decision": "FAIL"
+  },
+  {
+    "file": "tray_006.png",
+    "labels": [
+      {
+        "slot": "r0c0",
+        "center": [
+          120,
+          120
+        ],
+        "ground_truth": "ok"
+      },
+      {
+        "slot": "r0c1",
+        "center": [
+          280,
+          120
+        ],
+        "ground_truth": "scratch"
+      },
+      {
+        "slot": "r0c2",
+        "center": [
+          440,
+          120
+        ],
+        "ground_truth": "ok"
+      },
+      {
+        "slot": "r0c3",
+        "center": [
+          600,
+          120
+        ],
+        "ground_truth": "misaligned"
+      },
+      {
+        "slot": "r1c0",
+        "center": [
+          120,
+          280
+        ],
+        "ground_truth": "ok"
+      },
+      {
+        "slot": "r1c1",
+        "center": [
+          280,
+          280
+        ],
+        "ground_truth": "misaligned"
+      },
+      {
+        "slot": "r1c2",
+        "center": [
+          440,
+          280
+        ],
+        "ground_truth": "missing"
+      },
+      {
+        "slot": "r1c3",
+        "center": [
+          600,
+          280
+        ],
+        "ground_truth": "misaligned"
+      },
+      {
+        "slot": "r2c0",
+        "center": [
+          120,
+          440
+        ],
+        "ground_truth": "scratch"
+      },
+      {
+        "slot": "r2c1",
+        "center": [
+          280,
+          440
+        ],
+        "ground_truth": "discoloration"
+      },
+      {
+        "slot": "r2c2",
+        "center": [
+          440,
+          440
+        ],
+        "ground_truth": "scratch"
+      },
+      {
+        "slot": "r2c3",
+        "center": [
+          600,
+          440
+        ],
+        "ground_truth": "discoloration"
+      }
+    ],
+    "expected_decision": "FAIL"
+  },
+  {
+    "file": "tray_007.png",
+    "labels": [
+      {
+        "slot": "r0c0",
+        "center": [
+          120,
+          120
+        ],
+        "ground_truth": "discoloration"
+      },
+      {
+        "slot": "r0c1",
+        "center": [
+          280,
+          120
+        ],
+        "ground_truth": "discoloration"
+      },
+      {
+        "slot": "r0c2",
+        "center": [
+          440,
+          120
+        ],
+        "ground_truth": "scratch"
+      },
+      {
+        "slot": "r0c3",
+        "center": [
+          600,
+          120
+        ],
+        "ground_truth": "missing"
+      },
+      {
+        "slot": "r1c0",
+        "center": [
+          120,
+          280
+        ],
+        "ground_truth": "scratch"
+      },
+      {
+        "slot": "r1c1",
+        "center": [
+          280,
+          280
+        ],
+        "ground_truth": "ok"
+      },
+      {
+        "slot": "r1c2",
+        "center": [
+          440,
+          280
+        ],
+        "ground_truth": "ok"
+      },
+      {
+        "slot": "r1c3",
+        "center": [
+          600,
+          280
+        ],
+        "ground_truth": "scratch"
+      },
+      {
+        "slot": "r2c0",
+        "center": [
+          120,
+          440
+        ],
+        "ground_truth": "missing"
+      },
+      {
+        "slot": "r2c1",
+        "center": [
+          280,
+          440
+        ],
+        "ground_truth": "ok"
+      },
+      {
+        "slot": "r2c2",
+        "center": [
+          440,
+          440
+        ],
+        "ground_truth": "discoloration"
+      },
+      {
+        "slot": "r2c3",
+        "center": [
+          600,
+          440
+        ],
+        "ground_truth": "misaligned"
+      }
+    ],
+    "expected_decision": "FAIL"
+  },
+  {
+    "file": "tray_008.png",
+    "labels": [
+      {
+        "slot": "r0c0",
+        "center": [
+          120,
+          120
+        ],
+        "ground_truth": "discoloration"
+      },
+      {
+        "slot": "r0c1",
+        "center": [
+          280,
+          120
+        ],
+        "ground_truth": "ok"
+      },
+      {
+        "slot": "r0c2",
+        "center": [
+          440,
+          120
+        ],
+        "ground_truth": "missing"
+      },
+      {
+        "slot": "r0c3",
+        "center": [
+          600,
+          120
+        ],
+        "ground_truth": "ok"
+      },
+      {
+        "slot": "r1c0",
+        "center": [
+          120,
+          280
+        ],
+        "ground_truth": "scratch"
+      },
+      {
+        "slot": "r1c1",
+        "center": [
+          280,
+          280
+        ],
+        "ground_truth": "ok"
+      },
+      {
+        "slot": "r1c2",
+        "center": [
+          440,
+          280
+        ],
+        "ground_truth": "misaligned"
+      },
+      {
+        "slot": "r1c3",
+        "center": [
+          600,
+          280
+        ],
+        "ground_truth": "ok"
+      },
+      {
+        "slot": "r2c0",
+        "center": [
+          120,
+          440
+        ],
+        "ground_truth": "discoloration"
+      },
+      {
+        "slot": "r2c1",
+        "center": [
+          280,
+          440
+        ],
+        "ground_truth": "misaligned"
+      },
+      {
+        "slot": "r2c2",
+        "center": [
+          440,
+          440
+        ],
+        "ground_truth": "missing"
+      },
+      {
+        "slot": "r2c3",
+        "center": [
+          600,
+          440
+        ],
+        "ground_truth": "ok"
+      }
+    ],
+    "expected_decision": "FAIL"
+  },
+  {
+    "file": "tray_009.png",
+    "labels": [
+      {
+        "slot": "r0c0",
+        "center": [
+          120,
+          120
+        ],
+        "ground_truth": "ok"
+      },
+      {
+        "slot": "r0c1",
+        "center": [
+          280,
+          120
+        ],
+        "ground_truth": "discoloration"
+      },
+      {
+        "slot": "r0c2",
+        "center": [
+          440,
+          120
+        ],
+        "ground_truth": "ok"
+      },
+      {
+        "slot": "r0c3",
+        "center": [
+          600,
+          120
+        ],
+        "ground_truth": "missing"
+      },
+      {
+        "slot": "r1c0",
+        "center": [
+          120,
+          280
+        ],
+        "ground_truth": "discoloration"
+      },
+      {
+        "slot": "r1c1",
+        "center": [
+          280,
+          280
+        ],
+        "ground_truth": "discoloration"
+      },
+      {
+        "slot": "r1c2",
+        "center": [
+          440,
+          280
+        ],
+        "ground_truth": "misaligned"
+      },
+      {
+        "slot": "r1c3",
+        "center": [
+          600,
+          280
+        ],
+        "ground_truth": "misaligned"
+      },
+      {
+        "slot": "r2c0",
+        "center": [
+          120,
+          440
+        ],
+        "ground_truth": "ok"
+      },
+      {
+        "slot": "r2c1",
+        "center": [
+          280,
+          440
+        ],
+        "ground_truth": "misaligned"
+      },
+      {
+        "slot": "r2c2",
+        "center": [
+          440,
+          440
+        ],
+        "ground_truth": "missing"
+      },
+      {
+        "slot": "r2c3",
+        "center": [
+          600,
+          440
+        ],
+        "ground_truth": "missing"
+      }
+    ],
+    "expected_decision": "FAIL"
+  },
+  {
+    "file": "tray_010.png",
+    "labels": [
+      {
+        "slot": "r0c0",
+        "center": [
+          120,
+          120
+        ],
+        "ground_truth": "discoloration"
+      },
+      {
+        "slot": "r0c1",
+        "center": [
+          280,
+          120
+        ],
+        "ground_truth": "scratch"
+      },
+      {
+        "slot": "r0c2",
+        "center": [
+          440,
+          120
+        ],
+        "ground_truth": "scratch"
+      },
+      {
+        "slot": "r0c3",
+        "center": [
+          600,
+          120
+        ],
+        "ground_truth": "scratch"
+      },
+      {
+        "slot": "r1c0",
+        "center": [
+          120,
+          280
+        ],
+        "ground_truth": "discoloration"
+      },
+      {
+        "slot": "r1c1",
+        "center": [
+          280,
+          280
+        ],
+        "ground_truth": "ok"
+      },
+      {
+        "slot": "r1c2",
+        "center": [
+          440,
+          280
+        ],
+        "ground_truth": "discoloration"
+      },
+      {
+        "slot": "r1c3",
+        "center": [
+          600,
+          280
+        ],
+        "ground_truth": "scratch"
+      },
+      {
+        "slot": "r2c0",
+        "center": [
+          120,
+          440
+        ],
+        "ground_truth": "missing"
+      },
+      {
+        "slot": "r2c1",
+        "center": [
+          280,
+          440
+        ],
+        "ground_truth": "ok"
+      },
+      {
+        "slot": "r2c2",
+        "center": [
+          440,
+          440
+        ],
+        "ground_truth": "scratch"
+      },
+      {
+        "slot": "r2c3",
+        "center": [
+          600,
+          440
+        ],
+        "ground_truth": "scratch"
+      }
+    ],
+    "expected_decision": "FAIL"
+  },
+  {
+    "file": "tray_011.png",
+    "labels": [
+      {
+        "slot": "r0c0",
+        "center": [
+          120,
+          120
+        ],
+        "ground_truth": "discoloration"
+      },
+      {
+        "slot": "r0c1",
+        "center": [
+          280,
+          120
+        ],
+        "ground_truth": "ok"
+      },
+      {
+        "slot": "r0c2",
+        "center": [
+          440,
+          120
+        ],
+        "ground_truth": "misaligned"
+      },
+      {
+        "slot": "r0c3",
+        "center": [
+          600,
+          120
+        ],
+        "ground_truth": "missing"
+      },
+      {
+        "slot": "r1c0",
+        "center": [
+          120,
+          280
+        ],
+        "ground_truth": "ok"
+      },
+      {
+        "slot": "r1c1",
+        "center": [
+          280,
+          280
+        ],
+        "ground_truth": "ok"
+      },
+      {
+        "slot": "r1c2",
+        "center": [
+          440,
+          280
+        ],
+        "ground_truth": "misaligned"
+      },
+      {
+        "slot": "r1c3",
+        "center": [
+          600,
+          280
+        ],
+        "ground_truth": "scratch"
+      },
+      {
+        "slot": "r2c0",
+        "center": [
+          120,
+          440
+        ],
+        "ground_truth": "ok"
+      },
+      {
+        "slot": "r2c1",
+        "center": [
+          280,
+          440
+        ],
+        "ground_truth": "ok"
+      },
+      {
+        "slot": "r2c2",
+        "center": [
+          440,
+          440
+        ],
+        "ground_truth": "ok"
+      },
+      {
+        "slot": "r2c3",
+        "center": [
+          600,
+          440
+        ],
+        "ground_truth": "ok"
+      }
+    ],
+    "expected_decision": "FAIL"
+  },
+  {
+    "file": "tray_012.png",
+    "labels": [
+      {
+        "slot": "r0c0",
+        "center": [
+          120,
+          120
+        ],
+        "ground_truth": "scratch"
+      },
+      {
+        "slot": "r0c1",
+        "center": [
+          280,
+          120
+        ],
+        "ground_truth": "ok"
+      },
+      {
+        "slot": "r0c2",
+        "center": [
+          440,
+          120
+        ],
+        "ground_truth": "missing"
+      },
+      {
+        "slot": "r0c3",
+        "center": [
+          600,
+          120
+        ],
+        "ground_truth": "discoloration"
+      },
+      {
+        "slot": "r1c0",
+        "center": [
+          120,
+          280
+        ],
+        "ground_truth": "ok"
+      },
+      {
+        "slot": "r1c1",
+        "center": [
+          280,
+          280
+        ],
+        "ground_truth": "scratch"
+      },
+      {
+        "slot": "r1c2",
+        "center": [
+          440,
+          280
+        ],
+        "ground_truth": "misaligned"
+      },
+      {
+        "slot": "r1c3",
+        "center": [
+          600,
+          280
+        ],
+        "ground_truth": "scratch"
+      },
+      {
+        "slot": "r2c0",
+        "center": [
+          120,
+          440
+        ],
+        "ground_truth": "scratch"
+      },
+      {
+        "slot": "r2c1",
+        "center": [
+          280,
+          440
+        ],
+        "ground_truth": "discoloration"
+      },
+      {
+        "slot": "r2c2",
+        "center": [
+          440,
+          440
+        ],
+        "ground_truth": "discoloration"
+      },
+      {
+        "slot": "r2c3",
+        "center": [
+          600,
+          440
+        ],
+        "ground_truth": "scratch"
+      }
+    ],
+    "expected_decision": "FAIL"
+  },
+  {
+    "file": "tray_013.png",
+    "labels": [
+      {
+        "slot": "r0c0",
+        "center": [
+          120,
+          120
+        ],
+        "ground_truth": "scratch"
+      },
+      {
+        "slot": "r0c1",
+        "center": [
+          280,
+          120
+        ],
+        "ground_truth": "missing"
+      },
+      {
+        "slot": "r0c2",
+        "center": [
+          440,
+          120
+        ],
+        "ground_truth": "missing"
+      },
+      {
+        "slot": "r0c3",
+        "center": [
+          600,
+          120
+        ],
+        "ground_truth": "misaligned"
+      },
+      {
+        "slot": "r1c0",
+        "center": [
+          120,
+          280
+        ],
+        "ground_truth": "ok"
+      },
+      {
+        "slot": "r1c1",
+        "center": [
+          280,
+          280
+        ],
+        "ground_truth": "discoloration"
+      },
+      {
+        "slot": "r1c2",
+        "center": [
+          440,
+          280
+        ],
+        "ground_truth": "ok"
+      },
+      {
+        "slot": "r1c3",
+        "center": [
+          600,
+          280
+        ],
+        "ground_truth": "missing"
+      },
+      {
+        "slot": "r2c0",
+        "center": [
+          120,
+          440
+        ],
+        "ground_truth": "ok"
+      },
+      {
+        "slot": "r2c1",
+        "center": [
+          280,
+          440
+        ],
+        "ground_truth": "ok"
+      },
+      {
+        "slot": "r2c2",
+        "center": [
+          440,
+          440
+        ],
+        "ground_truth": "ok"
+      },
+      {
+        "slot": "r2c3",
+        "center": [
+          600,
+          440
+        ],
+        "ground_truth": "ok"
+      }
+    ],
+    "expected_decision": "FAIL"
+  },
+  {
+    "file": "tray_014.png",
+    "labels": [
+      {
+        "slot": "r0c0",
+        "center": [
+          120,
+          120
+        ],
+        "ground_truth": "ok"
+      },
+      {
+        "slot": "r0c1",
+        "center": [
+          280,
+          120
+        ],
+        "ground_truth": "scratch"
+      },
+      {
+        "slot": "r0c2",
+        "center": [
+          440,
+          120
+        ],
+        "ground_truth": "scratch"
+      },
+      {
+        "slot": "r0c3",
+        "center": [
+          600,
+          120
+        ],
+        "ground_truth": "scratch"
+      },
+      {
+        "slot": "r1c0",
+        "center": [
+          120,
+          280
+        ],
+        "ground_truth": "ok"
+      },
+      {
+        "slot": "r1c1",
+        "center": [
+          280,
+          280
+        ],
+        "ground_truth": "ok"
+      },
+      {
+        "slot": "r1c2",
+        "center": [
+          440,
+          280
+        ],
+        "ground_truth": "scratch"
+      },
+      {
+        "slot": "r1c3",
+        "center": [
+          600,
+          280
+        ],
+        "ground_truth": "missing"
+      },
+      {
+        "slot": "r2c0",
+        "center": [
+          120,
+          440
+        ],
+        "ground_truth": "ok"
+      },
+      {
+        "slot": "r2c1",
+        "center": [
+          280,
+          440
+        ],
+        "ground_truth": "missing"
+      },
+      {
+        "slot": "r2c2",
+        "center": [
+          440,
+          440
+        ],
+        "ground_truth": "ok"
+      },
+      {
+        "slot": "r2c3",
+        "center": [
+          600,
+          440
+        ],
+        "ground_truth": "ok"
+      }
+    ],
+    "expected_decision": "FAIL"
+  },
+  {
+    "file": "tray_015.png",
+    "labels": [
+      {
+        "slot": "r0c0",
+        "center": [
+          120,
+          120
+        ],
+        "ground_truth": "missing"
+      },
+      {
+        "slot": "r0c1",
+        "center": [
+          280,
+          120
+        ],
+        "ground_truth": "ok"
+      },
+      {
+        "slot": "r0c2",
+        "center": [
+          440,
+          120
+        ],
+        "ground_truth": "misaligned"
+      },
+      {
+        "slot": "r0c3",
+        "center": [
+          600,
+          120
+        ],
+        "ground_truth": "discoloration"
+      },
+      {
+        "slot": "r1c0",
+        "center": [
+          120,
+          280
+        ],
+        "ground_truth": "ok"
+      },
+      {
+        "slot": "r1c1",
+        "center": [
+          280,
+          280
+        ],
+        "ground_truth": "ok"
+      },
+      {
+        "slot": "r1c2",
+        "center": [
+          440,
+          280
+        ],
+        "ground_truth": "ok"
+      },
+      {
+        "slot": "r1c3",
+        "center": [
+          600,
+          280
+        ],
+        "ground_truth": "ok"
+      },
+      {
+        "slot": "r2c0",
+        "center": [
+          120,
+          440
+        ],
+        "ground_truth": "ok"
+      },
+      {
+        "slot": "r2c1",
+        "center": [
+          280,
+          440
+        ],
+        "ground_truth": "ok"
+      },
+      {
+        "slot": "r2c2",
+        "center": [
+          440,
+          440
+        ],
+        "ground_truth": "discoloration"
+      },
+      {
+        "slot": "r2c3",
+        "center": [
+          600,
+          440
+        ],
+        "ground_truth": "ok"
+      }
+    ],
+    "expected_decision": "FAIL"
+  },
+  {
+    "file": "tray_016.png",
+    "labels": [
+      {
+        "slot": "r0c0",
+        "center": [
+          120,
+          120
+        ],
+        "ground_truth": "missing"
+      },
+      {
+        "slot": "r0c1",
+        "center": [
+          280,
+          120
+        ],
+        "ground_truth": "missing"
+      },
+      {
+        "slot": "r0c2",
+        "center": [
+          440,
+          120
+        ],
+        "ground_truth": "discoloration"
+      },
+      {
+        "slot": "r0c3",
+        "center": [
+          600,
+          120
+        ],
+        "ground_truth": "ok"
+      },
+      {
+        "slot": "r1c0",
+        "center": [
+          120,
+          280
+        ],
+        "ground_truth": "ok"
+      },
+      {
+        "slot": "r1c1",
+        "center": [
+          280,
+          280
+        ],
+        "ground_truth": "missing"
+      },
+      {
+        "slot": "r1c2",
+        "center": [
+          440,
+          280
+        ],
+        "ground_truth": "missing"
+      },
+      {
+        "slot": "r1c3",
+        "center": [
+          600,
+          280
+        ],
+        "ground_truth": "missing"
+      },
+      {
+        "slot": "r2c0",
+        "center": [
+          120,
+          440
+        ],
+        "ground_truth": "ok"
+      },
+      {
+        "slot": "r2c1",
+        "center": [
+          280,
+          440
+        ],
+        "ground_truth": "ok"
+      },
+      {
+        "slot": "r2c2",
+        "center": [
+          440,
+          440
+        ],
+        "ground_truth": "misaligned"
+      },
+      {
+        "slot": "r2c3",
+        "center": [
+          600,
+          440
+        ],
+        "ground_truth": "scratch"
+      }
+    ],
+    "expected_decision": "FAIL"
+  },
+  {
+    "file": "hard_faint_scratch.png",
+    "labels": [
+      {
+        "slot": "r0c0",
+        "center": [
+          120,
+          120
+        ],
+        "ground_truth": "ok"
+      },
+      {
+        "slot": "r0c1",
+        "center": [
+          280,
+          120
+        ],
+        "ground_truth": "ok"
+      },
+      {
+        "slot": "r0c2",
+        "center": [
+          440,
+          120
+        ],
+        "ground_truth": "ok"
+      },
+      {
+        "slot": "r0c3",
+        "center": [
+          600,
+          120
+        ],
+        "ground_truth": "ok"
+      },
+      {
+        "slot": "r1c0",
+        "center": [
+          120,
+          280
+        ],
+        "ground_truth": "ok"
+      },
+      {
+        "slot": "r1c1",
+        "center": [
+          280,
+          280
+        ],
+        "ground_truth": "scratch"
+      },
+      {
+        "slot": "r1c2",
+        "center": [
+          440,
+          280
+        ],
+        "ground_truth": "ok"
+      },
+      {
+        "slot": "r1c3",
+        "center": [
+          600,
+          280
+        ],
+        "ground_truth": "ok"
+      },
+      {
+        "slot": "r2c0",
+        "center": [
+          120,
+          440
+        ],
+        "ground_truth": "ok"
+      },
+      {
+        "slot": "r2c1",
+        "center": [
+          280,
+          440
+        ],
+        "ground_truth": "ok"
+      },
+      {
+        "slot": "r2c2",
+        "center": [
+          440,
+          440
+        ],
+        "ground_truth": "ok"
+      },
+      {
+        "slot": "r2c3",
+        "center": [
+          600,
+          440
+        ],
+        "ground_truth": "ok"
+      }
+    ],
+    "expected_decision": "FAIL"
+  },
+  {
+    "file": "hard_subtle_discoloration.png",
+    "labels": [
+      {
+        "slot": "r0c0",
+        "center": [
+          120,
+          120
+        ],
+        "ground_truth": "ok"
+      },
+      {
+        "slot": "r0c1",
+        "center": [
+          280,
+          120
+        ],
+        "ground_truth": "ok"
+      },
+      {
+        "slot": "r0c2",
+        "center": [
+          440,
+          120
+        ],
+        "ground_truth": "ok"
+      },
+      {
+        "slot": "r0c3",
+        "center": [
+          600,
+          120
+        ],
+        "ground_truth": "ok"
+      },
+      {
+        "slot": "r1c0",
+        "center": [
+          120,
+          280
+        ],
+        "ground_truth": "ok"
+      },
+      {
+        "slot": "r1c1",
+        "center": [
+          280,
+          280
+        ],
+        "ground_truth": "discoloration"
+      },
+      {
+        "slot": "r1c2",
+        "center": [
+          440,
+          280
+        ],
+        "ground_truth": "ok"
+      },
+      {
+        "slot": "r1c3",
+        "center": [
+          600,
+          280
+        ],
+        "ground_truth": "ok"
+      },
+      {
+        "slot": "r2c0",
+        "center": [
+          120,
+          440
+        ],
+        "ground_truth": "ok"
+      },
+      {
+        "slot": "r2c1",
+        "center": [
+          280,
+          440
+        ],
+        "ground_truth": "ok"
+      },
+      {
+        "slot": "r2c2",
+        "center": [
+          440,
+          440
+        ],
+        "ground_truth": "ok"
+      },
+      {
+        "slot": "r2c3",
+        "center": [
+          600,
+          440
+        ],
+        "ground_truth": "ok"
+      }
+    ],
+    "expected_decision": "FAIL"
+  },
+  {
+    "file": "hard_small_misalignment.png",
+    "labels": [
+      {
+        "slot": "r0c0",
+        "center": [
+          120,
+          120
+        ],
+        "ground_truth": "ok"
+      },
+      {
+        "slot": "r0c1",
+        "center": [
+          280,
+          120
+        ],
+        "ground_truth": "ok"
+      },
+      {
+        "slot": "r0c2",
+        "center": [
+          440,
+          120
+        ],
+        "ground_truth": "ok"
+      },
+      {
+        "slot": "r0c3",
+        "center": [
+          600,
+          120
+        ],
+        "ground_truth": "ok"
+      },
+      {
+        "slot": "r1c0",
+        "center": [
+          120,
+          280
+        ],
+        "ground_truth": "ok"
+      },
+      {
+        "slot": "r1c1",
+        "center": [
+          280,
+          280
+        ],
+        "ground_truth": "misaligned"
+      },
+      {
+        "slot": "r1c2",
+        "center": [
+          440,
+          280
+        ],
+        "ground_truth": "ok"
+      },
+      {
+        "slot": "r1c3",
+        "center": [
+          600,
+          280
+        ],
+        "ground_truth": "ok"
+      },
+      {
+        "slot": "r2c0",
+        "center": [
+          120,
+          440
+        ],
+        "ground_truth": "ok"
+      },
+      {
+        "slot": "r2c1",
+        "center": [
+          280,
+          440
+        ],
+        "ground_truth": "ok"
+      },
+      {
+        "slot": "r2c2",
+        "center": [
+          440,
+          440
+        ],
+        "ground_truth": "ok"
+      },
+      {
+        "slot": "r2c3",
+        "center": [
+          600,
+          440
+        ],
+        "ground_truth": "ok"
+      }
+    ],
+    "expected_decision": "FAIL"
+  },
+  {
+    "file": "edge_blurry.png",
+    "labels": null,
+    "expected_decision": "EDGE_CASE",
+    "edge_case_type": "blurry"
+  },
+  {
+    "file": "edge_empty.png",
+    "labels": null,
+    "expected_decision": "EDGE_CASE",
+    "edge_case_type": "empty"
+  },
+  {
+    "file": "edge_noise.png",
+    "labels": null,
+    "expected_decision": "EDGE_CASE",
+    "edge_case_type": "noise"
+  },
+  {
+    "file": "corrupt_file.png",
+    "labels": null,
+    "expected_decision": "EDGE_CASE",
+    "edge_case_type": "corrupt_file"
+  }
+]

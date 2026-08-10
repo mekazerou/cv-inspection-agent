@@ -1,0 +1,6 @@
+{
+  "input_file": "corrupt_file.png",
+  "final_decision": "REJECTED",
+  "reason": "unreadable",
+  "latency_sec": 0.0
+}
